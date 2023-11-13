@@ -1,6 +1,6 @@
 ---
 
-<div align="center">
+<div align="left">
     <p>
         App Version Info &copy;
  2023 bresearch
