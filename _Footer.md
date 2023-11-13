@@ -3,7 +3,7 @@
 <div align="center">
     <p>
         App Version Info &copy;
- bresearch 2023
+ 2023 bresearch
     </p>
 </div>
 
